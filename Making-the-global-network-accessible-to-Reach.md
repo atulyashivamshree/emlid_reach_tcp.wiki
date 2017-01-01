@@ -1,4 +1,3 @@
-#Making other hosts available to Reach
 The first problem can be solved using IP masking. Users of BeagleBone Black had faced a similar problem on how to share their internet connection with their beaglebone over USB. One solution is available on [beaglebone black share internet](https://elementztechblog.wordpress.com/2014/12/22/sharing-internet-using-network-over-usb-in-beaglebone-black/).
 
 ##Connecting to Reach
@@ -34,4 +33,6 @@ Run the following commands to enable IP forwarding on your system
 sudo iptables --table nat --append POSTROUTING --out-interface wlp2s0 -j MASQUERADE
 sudo iptables --append FORWARD --in-interface enp0s20u1 -j ACCEPT
 ```
-Here **enp0s20u1** is the virtual network over USB and **wlp2s0** is the wlan connection(with access to internet). Find out the name for your interface using ifconfig
+Here **enp0s20u1** is the virtual network over USB and **wlp2s0** is the wlan connection(with access to internet). Find out the name for your interface using ifconfig.
+
+Test if your setup was successful by pinging any website from reach.
