@@ -5,7 +5,7 @@ The IP forwarding does not work if the reach is connected to another router. ssh
 ```
 sudo rfkill block wlan
 ```
- TODO I am not sure why this doesn't work. Lets say reach is connected to a PC which has IP 192.168.4.107 on the global network. I have configured packet forwarding on the 107 system for port 80 to reach:80. If I try to connect to 107:80 from 106 the connection is unsuccessful.  I used tcpdump on reach to check the network packets. So packets do get forwarded to reach but the reply wasn't successful. I guessed the reason could be that reach tries to use the default gateway on WiFi connection for replying and that is why is it unsuccessful.
+ TODO I am not sure why this doesn't work. Lets say reach is connected to a PC which has IP 192.168.4.107 on the global network. I have configured packet forwarding on the 107 system for port 80 to reach:80. If I try to connect to 107:80 from 106 the connection is unsuccessful.  I used tcpdump on reach to check the network packets. Packets do get forwarded to reach but the reply isn't successful. I guess the reason could be that reach tries to use the default gateway on WiFi connection for replying and that is why is it unsuccessful.
 
 ## Configuration on host system
 You will also need to enable IP forwarding on the system. To do this:
