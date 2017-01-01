@@ -28,6 +28,18 @@ In case you wish to access internet on reach you will have to configure the defa
 echo "nameserver 8.8.8.8" >> /etc/resolv.conf
 ```
 ## Configure your system
+You will also need to enable IP forwarding on your system. To do this:
+```
+gedit /etc/sysctl.conf
+```
+Uncomment the line 
+```
+#net.ipv4.ip_forward=1
+```
+check if it has been enabled
+```
+cat /proc/sys/net/ipv4/ip_forward
+```
 Run the following commands to enable IP forwarding on your system 
 ```
 sudo iptables --table nat --append POSTROUTING --out-interface wlp2s0 -j MASQUERADE
