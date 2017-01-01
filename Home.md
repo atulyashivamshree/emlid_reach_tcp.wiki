@@ -15,9 +15,3 @@ Since the device is on a different network as the main Ethernet connection you w
 
 1. Reach can connect to any device on 192.168.1.0/24
 2. Any device on 192.168.1.0/24 should be able to establish connection with Reach
-
-##Making other hosts available to Reach
-The first problem can be solved using IP masking. Users of BeagleBone Black had faced a similar problem on how to share their internet connection with their beaglebone over USB. One solution is available on [beaglebone black share internet](https://elementztechblog.wordpress.com/2014/12/22/sharing-internet-using-network-over-usb-in-beaglebone-black/).
-
-##Making Reach available to everyone else
-In general we would be interested in accessing the webserver on Reach or a server on any other port on Reach. This can be done using the concept of Port forwarding on linux, more information on which is available on [port fowarding using iptables](http://www.systutorials.com/816/port-forwarding-using-iptables/)
